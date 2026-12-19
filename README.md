@@ -10,6 +10,7 @@ I'm interested in networking, cybersecurity and Linux system administration, and
 - **Systems:** Linux (VMware, Kali), user management, file permissions, Windows Server
 - **Databases:** MySQL (joins, filtering, basic database design)
 - **Security:** vulnerability assessment and basic penetration testing in lab environments
+- **Digital marketing:** social media marketing, basic SEO, content creation, market research
 
 ## Certifications
 
